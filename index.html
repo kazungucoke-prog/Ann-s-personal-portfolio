@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ann - Personal Portfolio Website | Premium Professional Portfolio">
+    <meta name="keywords" content="portfolio, developer, designer, professional">
+    <meta property="og:title" content="Ann - Personal Portfolio">
+    <meta property="og:description" content="Transforming Ideas Into Digital Reality">
+    <meta property="og:type" content="website">
+    <title>Ann - Personal Portfolio</title>
+    <link rel="stylesheet" href="./styles/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Animation Canvas -->
+    <canvas id="canvas-bg" class="fixed inset-0 pointer-events-none"></canvas>
+    
+    <!-- Top Navigation Bar -->
+    <header class="top-nav">
+        <div class="nav-brand" onclick="document.getElementById('home').scrollIntoView({behavior:'smooth'})">
+            <span class="brand-name">ANN</span>
+            <span class="brand-dot">.</span>
+        </div>
+        <nav class="social-nav">
+            <a href="#linkedin" target="_blank" rel="noopener" class="social-icon" title="LinkedIn" data-link="linkedin">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#github" target="_blank" rel="noopener" class="social-icon" title="GitHub" data-link="github">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="#instagram" target="_blank" rel="noopener" class="social-icon" title="Instagram" data-link="instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#email" class="social-icon" title="Email" data-link="email">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </nav>
+    </header>
+
+    <!-- Floating Navigation Sidebar -->
+    <nav class="floating-nav">
+        <div class="nav-items">
+            <a href="#home" class="nav-item active" data-section="home" title="Home">
+                <i class="fas fa-home"></i>
+                <span class="tooltip">Home</span>
+            </a>
+            <a href="#about" class="nav-item" data-section="about" title="About">
+                <i class="fas fa-user"></i>
+                <span class="tooltip">About</span>
+            </a>
+            <a href="#skills" class="nav-item" data-section="skills" title="Skills">
+                <i class="fas fa-star"></i>
+                <span class="tooltip">Skills</span>
+            </a>
+            <a href="#projects" class="nav-item" data-section="projects" title="Projects">
+                <i class="fas fa-briefcase"></i>
+                <span class="tooltip">Projects</span>
+            </a>
+            <a href="#experience" class="nav-item" data-section="experience" title="Experience">
+                <i class="fas fa-history"></i>
+                <span class="tooltip">Experience</span>
+            </a>
+            <a href="#contact" class="nav-item" data-section="contact" title="Contact">
+                <i class="fas fa-envelope"></i>
+                <span class="tooltip">Contact</span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- HOME SECTION -->
+        <section id="home" class="section hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text animate-fade-in-left">
+                        <h3 class="hero-greeting">HELLO, I'M ANN</h3>
+                        <h1 class="hero-title">
+                            Transforming Ideas Into 
+                            <span class="gradient-text">Digital Reality</span>
+                        </h1>
+                        <p class="hero-description">
+                            I am a passionate and ambitious professional committed to innovation, continuous learning and creating meaningful impact through technology and creativity.
+                        </p>
+                        <div class="hero-cta">
+                            <button class="btn btn-primary" onclick="document.getElementById('projects').scrollIntoView({behavior:'smooth'})">
+                                <span>Explore My Portfolio</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                            <button class="btn btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+                                <span>Contact Me</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-image animate-fade-in-right">
+                        <div class="portrait-wrapper">
+                            <img src="./assets/portrait-placeholder.svg" alt="Ann's Professional Portrait" class="portrait">
+                            <div class="portrait-glow"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="scroll-indicator">
+                    <span>Scroll to explore</span>
+                    <div class="scroll-icon">
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section about">
+            <div class="container">
+                <h2 class="section-title animate-fade-in-up">Discover My Story</h2>
+                <div class="about-content">
+                    <div class="about-image animate-fade-in-left">
+                        <img src="./assets/portrait-placeholder.svg" alt="Ann" class="about-portrait">
+                    </div>
+                    <div class="about-text animate-fade-in-right">
+                        <p class="about-intro">
+                            My name is Ann, a passionate and ambitious professional with an interest in technology, innovation, creativity and professional development.
+                        </p>
+                        <p class="about-description">
+                            I believe in continuous learning, problem-solving and embracing opportunities that allow me to grow professionally and make meaningful contributions.
+                        </p>
+                        <p class="about-passion">
+                            I enjoy exploring new ideas, developing my capabilities and working with others to turn challenges into opportunities.
+                        </p>
+                        <div class="about-highlights">
+                            <div class="highlight">
+                                <i class="fas fa-rocket"></i>
+                                <h4>Innovation-Driven</h4>
+                                <p>Constantly seeking new solutions and technologies</p>
+                            </div>
+                            <div class="highlight">
+                                <i class="fas fa-brain"></i>
+                                <h4>Continuous Learner</h4>
+                                <p>Committed to professional growth and development</p>
+                            </div>
+                            <div class="highlight">
+                                <i class="fas fa-handshake"></i>
+                                <h4>Collaborative</h4>
+                                <p>Thriving when working with talented teams</p>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" onclick="downloadCV()">
+                            <i class="fas fa-download"></i>
+                            <span>Download My CV</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="section skills">
+            <div class="container">
+                <h2 class="section-title animate-fade-in-up">What I Bring to the Table</h2>
+                <div class="skills-grid" id="skills-grid">
+                    <!-- Skills populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="section projects">
+            <div class="container">
+                <h2 class="section-title animate-fade-in-up">Selected Projects</h2>
+                <div class="projects-filter" id="projects-filter">
+                    <!-- Filter buttons populated by JavaScript -->
+                </div>
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Projects populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience" class="section experience">
+            <div class="container">
+                <h2 class="section-title animate-fade-in-up">My Professional Journey</h2>
+                <div class="timeline" id="timeline">
+                    <!-- Timeline items populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION SECTION -->
+        <section id="education" class="section education">
+            <div class="container">
+                <h2 class="section-title animate-fade-in-up">My Academic Background</h2>
+                <div class="education-content">
+                    <div class="education-grid" id="education-grid">
+                        <!-- Education items populated by JavaScript -->
+                    </div>
+                    <div class="certifications">
+                        <h3>Certifications & Training</h3>
+                        <div class="certifications-list" id="certifications-list">
+                            <!-- Certifications populated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <h2 class="section-title animate-fade-in-up">Let's Create Something Amazing Together</h2>
+                <p class="contact-intro">
+                    I am always open to meaningful connections, professional opportunities, collaborations and exciting projects. Feel free to get in touch.
+                </p>
+                <div class="contact-content">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="error-message" id="name-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="email-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <input type="text" id="subject" name="subject" required>
+                            <span class="error-message" id="subject-error"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <span class="error-message" id="message-error"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                        <div class="success-message" id="success-message">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Message sent successfully! I'll get back to you soon.</span>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <span class="brand-name">ANN</span>
+                <p class="footer-description">Designed with passion. Built for impact.</p>
+            </div>
+            <div class="footer-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-social">
+                <a href="#linkedin" target="_blank" rel="noopener" data-link="linkedin">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#github" target="_blank" rel="noopener" data-link="github">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="#instagram" target="_blank" rel="noopener" data-link="instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Ann. All rights reserved.</p>
+            <button class="back-to-top" id="back-to-top" title="Back to top">
+                <i class="fas fa-arrow-up"></i>
+            </button>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./js/background.js"></script>
+    <script src="./js/data.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
